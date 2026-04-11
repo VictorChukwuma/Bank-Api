@@ -30,7 +30,3 @@ This project demonstrates authentication, business logic, database relationships
 3. Run `dotnet ef database update`
 4. Run `dotnet run`
 5. Open Swagger to test endpoints
-
-## Author
-Victor Chukwuma
-Backend Developer (C# / .NET)
